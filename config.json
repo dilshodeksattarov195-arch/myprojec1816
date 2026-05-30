@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "ordercalculate",
+        "uuid": 8371760,
+        "checksum": "ywlazh"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
